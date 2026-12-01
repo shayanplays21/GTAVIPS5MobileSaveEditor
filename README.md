@@ -28,6 +28,10 @@ The original application is not just a static webpage. Its browser UI calls a Py
 - A successful build is not proof of a successful PS5 transfer. Each platform milestone must be tested separately.
 - Always keep an untouched copy of the original save. Editing can corrupt a save.
 
+## Android prototype
+
+An initial native Android diagnostics shell now lives in `android/`. It reports Wi-Fi connectivity, local IPv4 addresses, and whether TCP ports 1004/1005 can be bound. This is deliberately only a network-readiness prototype: it does **not** run the Save Garage Python engine, accept PS5 transfers, or edit saves. The GitHub Actions workflow in `.github/workflows/android.yml` is configured to build a debug APK and publish it as an artifact when the workflow completes.
+
 ## Build status
 
 See [PORTING_PLAN.md](PORTING_PLAN.md) for the implementation stages and verification checklist.
