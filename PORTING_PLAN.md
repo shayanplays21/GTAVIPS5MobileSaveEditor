@@ -26,7 +26,7 @@ The upstream transfer notes document PS5-to-host TCP connections on ports 1004 (
 
 ## Milestones and acceptance tests
 
-- [ ] M0 — Upstream audit: pin a commit; inventory imports, subprocess calls, native dependencies, UI API routes, transfer listeners, and licence notices.
+- [x] M0 — Initial upstream audit: pinned tree `cce8bab6ae4cf170a83cfc0cf243fe8d8b85ea0a`; recorded the service/UI shape, transfer ports, API security model, and mobile risks in [UPSTREAM_AUDIT.md](UPSTREAM_AUDIT.md). A full import/subprocess/native-dependency inventory remains part of Android runtime work.
 - [ ] M1 — Android runtime: launch the unchanged service and render its UI locally; verify health/state API.
 - [ ] M2 — Android transfer: discover PS5, receive a save, show progress, and send it back on a real home network.
 - [ ] M3 — Android editor: sign in, decrypt, edit a harmless field, re-encrypt, and confirm the PS5 loads the save.
